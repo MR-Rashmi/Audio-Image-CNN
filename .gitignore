@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset
+ESC-50-master/
+
+# Extracted features / arrays
+*.npz
+*.npy
+
+# Trained model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Logs and generated temporary files
+runs/
+logs/
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
